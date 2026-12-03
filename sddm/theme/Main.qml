@@ -297,6 +297,7 @@ Item {
             Banner {}
 
             Item {
+                z: 1 // keeps the drop-down list above the buttons
                 width: parent.width
                 height: 120
 
@@ -310,7 +311,7 @@ Item {
                 }
                 ClassicComboBox {
                     id: actionCombo
-                    z: 1
+                    z: 1 // above the description label
                     x: 60; y: 36
                     width: 240; height: 20
                     model: shutdownActions
