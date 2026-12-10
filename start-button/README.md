@@ -5,7 +5,8 @@ Plasma style can change that. This folder builds **Start Menu (Plasma 2000)**
 (`io.github.inf_ee.plasma2000.start`): an unmodified copy of Kickoff for your Plasma
 version, except that the panel button is a raised Win2000-style button with a
 16px icon and bold "Start", drawn sunken while the menu is open. The menu
-itself is stock Kickoff.
+itself is stock Kickoff, except that its tooltips are drawn by the panel style
+(Win2000 yellow) instead of the grey, rounded app-style ones.
 
 The built-in Kickoff is not touched.
 
@@ -16,7 +17,8 @@ The built-in Kickoff is not touched.
   branch), applies `patch_main.py`, installs to
   `~/.local/share/plasma/plasmoids/io.github.inf_ee.plasma2000.start/`.
   Needs `curl`, `python3` and a network connection.
-- `patch_main.py`: the only changes (button bevel, icon size, bold label). Each
+- `patch_main.py`: the only changes (button bevel, icon size, bold label, the
+  tab marker in the footer, and tooltips). Each
   edit must match upstream exactly once, and the names the new code uses must
   still exist, so if KDE changes the file the build stops with an error instead
   of producing something broken.

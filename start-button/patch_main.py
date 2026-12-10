@@ -6,6 +6,7 @@
 Changes the compact (panel) representation in main.qml:
 - a raised 3D bevel behind icon + label, sunken while the menu is open
 - small (16px) icon, bold label at normal size, no hover glow
+Also patches Footer.qml (tab marker) and the menu's tooltips (see the end).
 Each edit must match exactly once, so a changed upstream file fails loudly.
 """
 import sys
@@ -133,3 +134,48 @@ replace('prefix: tabBar.position === PC3.TabBar.Header ? "north-active-tab" : "s
         'prefix: "north-active-tab"')
 open(fpath, "w", encoding="utf-8").write(s)
 print("patched", fpath)
+
+# Tooltips: Kickoff uses attached tooltips (PC3.ToolTip.text: ...), which Qt creates
+# from the app style (qqc2-desktop-style: grey, rounded, shadow). A child PC3.ToolTip
+# is drawn by the panel style instead (widgets/tooltip.svg: Win2000 yellow).
+# The attached properties become plain properties of the same object, so their
+# expressions (text, hovered, containsMouse...) keep their meaning; the child
+# tooltip reads them through its parent.
+import re
+
+TOOLTIP_PROPS = {"text": "string", "visible": "bool", "delay": "int"}
+CHILD = """{i}PC3.ToolTip {{ // Plasma 2000: panel-style tooltip instead of the attached one
+{i}    text: parent.p2kToolTipText
+{i}    visible: parent.p2kToolTipVisible
+{i}    delay: parent.p2kToolTipDelay
+{i}}}
+"""
+
+
+def patch_tooltips(name, groups, declare=True):
+    global s
+    fpath = os.path.join(os.path.dirname(path), name)
+    s = open(fpath, encoding="utf-8").read()
+    starts = list(re.finditer(r"^( *)PC3\.ToolTip\.text:", s, re.M))
+    if len(starts) != groups:
+        sys.exit(f"patch_main.py: expected {groups} tooltip(s) in {name}, found {len(starts)}")
+    if declare:
+        for m in reversed(starts):
+            s = s[:m.start()] + CHILD.format(i=m.group(1)) + s[m.start():]
+    for prop, typ in TOOLTIP_PROPS.items():
+        decl = f"property {typ} " if declare else ""
+        s = re.sub(rf"^( *)PC3\.ToolTip\.{prop}:", rf"\g<1>{decl}p2kToolTip{prop.capitalize()}:", s, flags=re.M)
+    s = s.replace("PC3.ToolTip.text", "p2kToolTipText")
+    if "PC3.ToolTip." in s:
+        sys.exit(f"patch_main.py: {name} uses a tooltip property this patch doesn't handle")
+    if declare and s.count("property bool p2kToolTipVisible:") != groups:
+        sys.exit(f"patch_main.py: {name}: every tooltip needs text, visible and delay")
+    open(fpath, "w", encoding="utf-8").write(s)
+    print("patched", fpath)
+
+
+patch_tooltips("AbstractKickoffItemDelegate.qml", 1)
+patch_tooltips("LeaveButtons.qml", 2)
+patch_tooltips("Header.qml", 3)
+# its sizing dummies set the delegates' tooltip text
+patch_tooltips("KickoffSingleton.qml", 2, declare=False)

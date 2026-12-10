@@ -103,6 +103,12 @@
           .ColorScheme-ButtonHover {
           color:#84827d;
           }
+          .ColorScheme-TooltipText {
+          color:#000000;
+          }
+          .ColorScheme-TooltipBackground{
+          color:#ffffe1;
+          }
           .ColorScheme-ButtonFocus{
           color:#363e41;
           }
@@ -220,7 +226,7 @@
     <rect
        style="opacity:1;fill:currentColor;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:4.91372;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.556098;paint-order:normal;shape-rendering:crispEdges"
        id="center"
-       class="ColorScheme-Background"
+       class="ColorScheme-TooltipBackground"
        width="32"
        height="32"
        x="192.62259"
@@ -234,7 +240,7 @@
          height="32"
          width="4"
          id="qqe"
-         class="ColorScheme-Background"
+         class="ColorScheme-TooltipBackground"
          style="opacity:1;fill:currentColor;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:4.25539;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.556098;paint-order:normal;shape-rendering:crispEdges" />
       <rect
          y="305.2995"
@@ -242,7 +248,7 @@
          height="32"
          width="1"
          id="bfd"
-         class="ColorScheme-ButtonFocus"
+         class="ColorScheme-TooltipText"
          style="opacity:1;fill:currentColor;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:3.47452;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.556098;paint-order:normal;shape-rendering:crispEdges" />
       <rect
          y="305.2995"
@@ -250,7 +256,7 @@
          height="32"
          width="1"
          id="rect2"
-         class="ColorScheme-ButtonHover"
+         class="ColorScheme-TooltipBackground"
          style="opacity:1;fill:currentColor;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:3.47452;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.556098;paint-order:normal;shape-rendering:crispEdges" />
     </g>
     <g
@@ -260,7 +266,7 @@
          transform="rotate(90)"
          style="opacity:1;fill:currentColor;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:4.2554;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.556098;paint-order:normal;shape-rendering:crispEdges"
          id="qqg"
-         class="ColorScheme-Background"
+         class="ColorScheme-TooltipBackground"
          width="4.0000014"
          height="32"
          x="349.45035"
@@ -269,7 +275,7 @@
          transform="rotate(90)"
          style="opacity:1;fill:currentColor;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:3.47452;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.556098;paint-order:normal;shape-rendering:crispEdges"
          id="bfb"
-         class="ColorScheme-ButtonFocus"
+         class="ColorScheme-TooltipText"
          width="1"
          height="32"
          x="353.45035"
@@ -278,7 +284,7 @@
          transform="rotate(90)"
          style="opacity:1;fill:currentColor;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:3.47452;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.556098;paint-order:normal;shape-rendering:crispEdges"
          id="rect1"
-         class="ColorScheme-ButtonHover"
+         class="ColorScheme-TooltipBackground"
          width="1"
          height="32"
          x="352.45035"
@@ -289,7 +295,7 @@
        transform="translate(-5.9314109,-18.533394)">
       <rect
          style="opacity:1;fill:currentColor;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:12.2843;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.556098;paint-order:normal;shape-rendering:crispEdges"
-         class="ColorScheme-ButtonFocus"
+         class="ColorScheme-TooltipText"
          id="rect925"
          width="5"
          height="5"
@@ -303,7 +309,7 @@
          height="3.9999995"
          width="4.000001"
          id="qqf"
-         class="ColorScheme-ButtonHover"
+         class="ColorScheme-TooltipBackground"
          style="opacity:1;fill:currentColor;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:7.37057;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.556098;paint-order:normal;shape-rendering:crispEdges" />
       <rect
          transform="rotate(90)"
@@ -312,7 +318,7 @@
          height="2.9999993"
          width="3.000001"
          id="rect3"
-         class="ColorScheme-Background"
+         class="ColorScheme-TooltipBackground"
          style="opacity:1;fill:currentColor;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:7.37057;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.556098;paint-order:normal;shape-rendering:crispEdges" />
     </g>
     <g
@@ -324,13 +330,13 @@
          height="32"
          width="5"
          id="qqa"
-         class="ColorScheme-Background"
+         class="ColorScheme-TooltipBackground"
          style="opacity:1;fill:currentColor;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5.49369;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.556098;paint-order:normal;shape-rendering:crispEdges"
          transform="matrix(0,-1,-1,0,0,0)" />
       <rect
          style="opacity:1;fill:currentColor;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:3.47452;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.556098;paint-order:normal;shape-rendering:crispEdges"
          id="vfb"
-         class="ColorScheme-ViewFocus"
+         class="ColorScheme-TooltipText"
          width="1"
          height="32"
          x="-284.46603"
@@ -347,7 +353,7 @@
          height="4.00001"
          width="4.0000081"
          id="qqd"
-         class="ColorScheme-Background"
+         class="ColorScheme-TooltipBackground"
          style="opacity:1;fill:currentColor;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:7.37058;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.556098;paint-order:normal;shape-rendering:crispEdges" />
       <rect
          transform="matrix(0,-1,-1,0,0,0)"
@@ -356,7 +362,7 @@
          height="1.0000051"
          width="5.0000081"
          id="rect4"
-         class="ColorScheme-ButtonFocus"
+         class="ColorScheme-TooltipText"
          style="opacity:1;fill:currentColor;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:7.3706;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.556098;paint-order:normal;shape-rendering:crispEdges" />
       <rect
          transform="matrix(0,-1,-1,0,0,0)"
@@ -365,7 +371,7 @@
          height="1.0000051"
          width="4"
          id="rect5"
-         class="ColorScheme-ButtonHover"
+         class="ColorScheme-TooltipBackground"
          style="opacity:1;fill:currentColor;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:7.3706;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.556098;paint-order:normal;shape-rendering:crispEdges" />
       <rect
          transform="matrix(0,-1,-1,0,0,0)"
@@ -374,7 +380,7 @@
          height="3.9999642"
          width="1.0000081"
          id="rect6"
-         class="ColorScheme-ViewFocus"
+         class="ColorScheme-TooltipText"
          style="opacity:1;fill:currentColor;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:7.37059;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.556098;paint-order:normal;shape-rendering:crispEdges" />
     </g>
     <g
@@ -384,7 +390,7 @@
          style="opacity:1;fill:currentColor;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5.4937;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.556098;paint-order:normal;shape-rendering:crispEdges"
          id="qqk"
          width="4.999999"
-         class="ColorScheme-Background"
+         class="ColorScheme-TooltipBackground"
          height="32.000008"
          x="-192.62259"
          y="307.37134" />
@@ -395,7 +401,7 @@
          height="32"
          width="1"
          id="vfe"
-         class="ColorScheme-ViewFocus"
+         class="ColorScheme-TooltipText"
          style="opacity:1;fill:currentColor;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:3.47452;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.556098;paint-order:normal;shape-rendering:crispEdges" />
     </g>
     <g
@@ -403,7 +409,7 @@
       <rect
          style="fill:currentColor;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:9.82745;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.556098;paint-order:normal;shape-rendering:crispEdges"
          id="rect2864"
-         class="ColorScheme-ViewFocus"
+         class="ColorScheme-TooltipText"
          width="5.0000081"
          height="4.9999852"
          x="-307.37134"
@@ -412,7 +418,7 @@
       <rect
          style="fill:currentColor;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:7.37057;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.556098;paint-order:normal;shape-rendering:crispEdges"
          id="qql"
-         class="ColorScheme-Background"
+         class="ColorScheme-TooltipBackground"
          width="4.0000076"
          height="4.0000148"
          x="-307.37134"
@@ -461,7 +467,7 @@
          height="4.00001"
          width="4.0000081"
          id="rect7"
-         class="ColorScheme-Background"
+         class="ColorScheme-TooltipBackground"
          style="opacity:1;fill:currentColor;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:7.37058;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.556098;paint-order:normal;shape-rendering:crispEdges" />
       <rect
          transform="matrix(0,-1,-1,0,0,0)"
@@ -470,7 +476,7 @@
          height="4.9999781"
          width="1"
          id="rect8"
-         class="ColorScheme-ButtonFocus"
+         class="ColorScheme-TooltipText"
          style="opacity:1;fill:currentColor;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:7.3706;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.556098;paint-order:normal;shape-rendering:crispEdges" />
       <rect
          transform="matrix(0,-1,-1,0,0,0)"
@@ -479,7 +485,7 @@
          height="4"
          width="0.99999917"
          id="rect9"
-         class="ColorScheme-ButtonHover"
+         class="ColorScheme-TooltipBackground"
          style="opacity:1;fill:currentColor;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:7.3706;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.556098;paint-order:normal;shape-rendering:crispEdges" />
       <rect
          transform="matrix(0,-1,-1,0,0,0)"
@@ -488,7 +494,7 @@
          height="0.99998647"
          width="3.9999804"
          id="rect10"
-         class="ColorScheme-ViewFocus"
+         class="ColorScheme-TooltipText"
          style="opacity:1;fill:currentColor;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:7.37059;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.556098;paint-order:normal;shape-rendering:crispEdges" />
     </g>
   </g>
